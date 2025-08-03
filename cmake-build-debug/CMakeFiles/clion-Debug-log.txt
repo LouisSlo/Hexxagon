@@ -1,0 +1,32 @@
+/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/Applications/CLion.app/Contents/bin/ninja/mac/aarch64/ninja -G Ninja -S "/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon" -B "/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug"
+-- The C compiler identification is AppleClang 17.0.0.17000013
+-- The CXX compiler identification is AppleClang 17.0.0.17000013
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /Library/Developer/CommandLineTools/usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /Library/Developer/CommandLineTools/usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+Cloning into 'fmt-src'...
+HEAD is now at 0c9fce2f Update version
+fatal: Unable to read current working directory: No such file or directory
+CMake Error at cmake-build-debug/CMakeFiles/fc-tmp/fmt/fmt-gitclone.cmake:75 (message):
+  Failed to update submodules in:
+  '/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2
+  /CPJ/Hexagon/cmake-build-debug/_deps/fmt-src'
+Call Stack (most recent call first):
+  cmake-build-debug/CMakeFiles/fc-tmp/fmt/download.cmake:7 (include)
+  /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/share/cmake-3.31/Modules/FetchContent.cmake:1753 (include)
+  /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/share/cmake-3.31/Modules/FetchContent.cmake:1706 (__FetchContent_doStepDirect)
+  /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/share/cmake-3.31/Modules/FetchContent.cmake:1607 (__FetchContent_populateDirect)
+  /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/share/cmake-3.31/Modules/FetchContent.cmake:2145:EVAL:2 (__FetchContent_doPopulation)
+  /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/share/cmake-3.31/Modules/FetchContent.cmake:2145 (cmake_language)
+  /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/share/cmake-3.31/Modules/FetchContent.cmake:2384 (__FetchContent_Populate)
+  CMakeLists.txt:15 (FetchContent_MakeAvailable)
+
+
+-- Configuring incomplete, errors occurred!

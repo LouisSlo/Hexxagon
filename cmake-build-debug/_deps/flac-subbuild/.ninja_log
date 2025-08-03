@@ -1,0 +1,37 @@
+# ninja log v6
+16	2342	1747513914709805439	flac-populate-prefix/src/flac-populate-stamp/flac-populate-download	204f40e8158a5bde
+1	16	1747513912383468241	flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir	1cb175f692130d81
+161	209	1747568916683368000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	a6210e92fdb0663b
+1	16	1747513912383468241	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir	1cb175f692130d81
+0	120	1747568916475311483	flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	1079e2754e273626
+0	120	1747568916475311483	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	1079e2754e273626
+242	257	1747568916731584000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	22f6a99832df2894
+120	161	1747568916635376000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	1ad421ae16ac889
+209	226	1747568916699911000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	86db8a3764e17ff
+16	2342	1747513914709805439	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-download	204f40e8158a5bde
+209	226	1747568916699911000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	86db8a3764e17ff
+242	257	1747568916731584000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	22f6a99832df2894
+226	242	1747568916716604000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	31aa7405fb1523b5
+257	279	1747568916753491000	CMakeFiles/flac-populate-complete	cfbbc48cf7c345e6
+161	209	1747568916683368000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	a6210e92fdb0663b
+120	161	1747568916635376000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	1ad421ae16ac889
+226	242	1747568916716604000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	31aa7405fb1523b5
+257	279	1747568916753491000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	cfbbc48cf7c345e6
+257	279	1747568916753491000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/CMakeFiles/flac-populate-complete	cfbbc48cf7c345e6
+257	279	1747568916753491000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	cfbbc48cf7c345e6
+0	181	1747600389459665238	flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	1079e2754e273626
+0	181	1747600389459665238	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	1079e2754e273626
+181	213	1747600389671408000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	1ad421ae16ac889
+181	213	1747600389671408000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	1ad421ae16ac889
+213	227	1747600389685849000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	a6210e92fdb0663b
+213	227	1747600389685849000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	a6210e92fdb0663b
+227	242	1747600389700414000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	86db8a3764e17ff
+227	242	1747600389700414000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	86db8a3764e17ff
+242	258	1747600389717229000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	31aa7405fb1523b5
+242	258	1747600389717229000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	31aa7405fb1523b5
+258	274	1747600389732547000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	22f6a99832df2894
+258	274	1747600389732547000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	22f6a99832df2894
+274	294	1747600389753013000	CMakeFiles/flac-populate-complete	cfbbc48cf7c345e6
+274	294	1747600389753013000	flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	cfbbc48cf7c345e6
+274	294	1747600389753013000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/CMakeFiles/flac-populate-complete	cfbbc48cf7c345e6
+274	294	1747600389753013000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	cfbbc48cf7c345e6

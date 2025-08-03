@@ -1,0 +1,37 @@
+# ninja log v6
+0	15	1747513909097605153	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	ff137bbd73e2e3ea
+0	211	1747568915997277394	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	30e7d41afab0d1b
+238	256	1747568916252495000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	1c8ca3421cef015a
+15	1358	1747513910439961605	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	d4a790d5dfdf1838
+15	1358	1747513910439961605	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	d4a790d5dfdf1838
+0	15	1747513909097605153	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	ff137bbd73e2e3ea
+238	256	1747568916252495000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	1c8ca3421cef015a
+0	211	1747568915997277394	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	30e7d41afab0d1b
+212	238	1747568916234519000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	37e483b93f92c5fc
+212	238	1747568916234519000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	37e483b93f92c5fc
+306	363	1747568916359016000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	85b35c36d6f2a3a7
+306	363	1747568916359016000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete	85b35c36d6f2a3a7
+256	276	1747568916272211000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	6653c0564fd1f4c4
+306	363	1747568916359016000	CMakeFiles/ogg-populate-complete	85b35c36d6f2a3a7
+306	363	1747568916359016000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	85b35c36d6f2a3a7
+276	290	1747568916286859000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	2fb015411b72e9d
+256	276	1747568916272211000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	6653c0564fd1f4c4
+290	306	1747568916302804000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	64233ca2065e1e01
+276	290	1747568916286859000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	2fb015411b72e9d
+290	306	1747568916302804000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	64233ca2065e1e01
+1	230	1747600386708055948	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	30e7d41afab0d1b
+1	230	1747600386708055948	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	30e7d41afab0d1b
+230	260	1747600386966827000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	37e483b93f92c5fc
+230	260	1747600386966827000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	37e483b93f92c5fc
+261	283	1747600386989370000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	1c8ca3421cef015a
+261	283	1747600386989370000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	1c8ca3421cef015a
+283	300	1747600387006855000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	6653c0564fd1f4c4
+283	300	1747600387006855000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	6653c0564fd1f4c4
+300	324	1747600387029519000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	2fb015411b72e9d
+300	324	1747600387029519000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	2fb015411b72e9d
+324	344	1747600387051102000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	64233ca2065e1e01
+324	344	1747600387051102000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	64233ca2065e1e01
+345	381	1747600387087489000	CMakeFiles/ogg-populate-complete	85b35c36d6f2a3a7
+345	381	1747600387087489000	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	85b35c36d6f2a3a7
+345	381	1747600387087489000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete	85b35c36d6f2a3a7
+345	381	1747600387087489000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	85b35c36d6f2a3a7

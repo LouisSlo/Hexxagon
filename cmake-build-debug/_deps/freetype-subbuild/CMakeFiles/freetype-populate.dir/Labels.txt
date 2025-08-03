@@ -1,0 +1,14 @@
+# Target labels
+ freetype-populate
+# Source files and their labels
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update.rule

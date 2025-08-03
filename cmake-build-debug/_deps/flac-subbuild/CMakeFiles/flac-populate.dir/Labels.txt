@@ -1,0 +1,14 @@
+# Target labels
+ flac-populate
+# Source files and their labels
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/CMakeFiles/flac-populate
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/CMakeFiles/flac-populate.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/CMakeFiles/flac-populate-complete.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-build.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-download.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-install.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-test.rule
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-update.rule

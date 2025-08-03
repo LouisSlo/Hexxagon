@@ -1,0 +1,37 @@
+# ninja log v6
+221	237	1747568915834462000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	ea0c78863b567650
+237	255	1747568915852647000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	5ccdf42c607ef76
+1	170	1747568915598723579	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	362f7c7f9662907a
+255	295	1747568915892000000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	653ffd478c404797
+0	16	1747513897949720270	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	721fb9e0ddf77611
+221	237	1747568915834462000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	ea0c78863b567650
+16	10303	1747513908235508492	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	e5908dcd6b4dbac5
+170	191	1747568915788226000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	ef5e3fd364631343
+0	16	1747513897949720270	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	721fb9e0ddf77611
+237	255	1747568915852647000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	5ccdf42c607ef76
+295	317	1747568915914846000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	200885fe85b50b0f
+191	221	1747568915818567000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	4d0db160ecee415c
+170	191	1747568915788226000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	ef5e3fd364631343
+16	10303	1747513908235508492	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	e5908dcd6b4dbac5
+255	295	1747568915892000000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	653ffd478c404797
+191	221	1747568915818567000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	4d0db160ecee415c
+1	170	1747568915598723579	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	362f7c7f9662907a
+295	317	1747568915914846000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete	200885fe85b50b0f
+295	317	1747568915914846000	CMakeFiles/freetype-populate-complete	200885fe85b50b0f
+295	317	1747568915914846000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	200885fe85b50b0f
+1	239	1747600385693997339	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	362f7c7f9662907a
+1	239	1747600385693997339	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	362f7c7f9662907a
+239	313	1747600386004914000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	ef5e3fd364631343
+239	313	1747600386004914000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	ef5e3fd364631343
+313	350	1747600386041892000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	4d0db160ecee415c
+313	350	1747600386041892000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	4d0db160ecee415c
+350	386	1747600386078693000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	ea0c78863b567650
+350	386	1747600386078693000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	ea0c78863b567650
+386	419	1747600386111682000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	5ccdf42c607ef76
+386	419	1747600386111682000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	5ccdf42c607ef76
+420	448	1747600386139951000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	653ffd478c404797
+420	448	1747600386139951000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	653ffd478c404797
+449	492	1747600386183738000	CMakeFiles/freetype-populate-complete	200885fe85b50b0f
+449	492	1747600386183738000	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	200885fe85b50b0f
+449	492	1747600386183738000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete	200885fe85b50b0f
+449	492	1747600386183738000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	200885fe85b50b0f

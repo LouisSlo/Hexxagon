@@ -1,0 +1,3 @@
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate.dir
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/CMakeFiles/edit_cache.dir
+/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/ogg-subbuild/CMakeFiles/rebuild_cache.dir

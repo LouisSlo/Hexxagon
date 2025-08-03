@@ -1,0 +1,37 @@
+# ninja log v6
+0	125	1747568916946361503	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	41f175c504e3f85b
+161	175	1747568917120927000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	e427a67cc36a99c2
+16	2729	1747513920797236638	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	3498abb959a889fb
+16	2729	1747513920797236638	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	3498abb959a889fb
+161	175	1747568917120927000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	e427a67cc36a99c2
+144	161	1747568917106782000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	5ff49cb064444766
+125	144	1747568917089277000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	c9e51d33b36d4554
+1	15	1747513918083745821	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	d68e3dd2cd609cf6
+175	190	1747568917135764000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	ef6a19aaa7e3ade9
+207	227	1747568917172825000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	b511d3b72b45380e
+125	144	1747568917089277000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	c9e51d33b36d4554
+0	125	1747568916946361503	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	41f175c504e3f85b
+1	15	1747513918083745821	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	d68e3dd2cd609cf6
+144	161	1747568917106782000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	5ff49cb064444766
+175	190	1747568917135764000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	ef6a19aaa7e3ade9
+191	207	1747568917152721000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	14de887facf78da4
+191	207	1747568917152721000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	14de887facf78da4
+207	227	1747568917172825000	CMakeFiles/vorbis-populate-complete	b511d3b72b45380e
+207	227	1747568917172825000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	b511d3b72b45380e
+207	227	1747568917172825000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	b511d3b72b45380e
+0	141	1747600395133398522	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	41f175c504e3f85b
+0	141	1747600395133398522	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	41f175c504e3f85b
+141	158	1747600395290648000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	c9e51d33b36d4554
+141	158	1747600395290648000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	c9e51d33b36d4554
+158	173	1747600395305771000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	5ff49cb064444766
+158	173	1747600395305771000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	5ff49cb064444766
+173	190	1747600395322372000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	e427a67cc36a99c2
+173	190	1747600395322372000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	e427a67cc36a99c2
+190	207	1747600395340044000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	ef6a19aaa7e3ade9
+190	207	1747600395340044000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	ef6a19aaa7e3ade9
+207	224	1747600395356922000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	14de887facf78da4
+207	224	1747600395356922000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	14de887facf78da4
+225	247	1747600395380074000	CMakeFiles/vorbis-populate-complete	b511d3b72b45380e
+225	247	1747600395380074000	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	b511d3b72b45380e
+225	247	1747600395380074000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	b511d3b72b45380e
+225	247	1747600395380074000	/Users/lubomyrslotvinskyi/Desktop/FINDER/UNI/Semester 2 /CPJ/Hexagon/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	b511d3b72b45380e
